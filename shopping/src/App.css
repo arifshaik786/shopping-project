@@ -1,0 +1,84 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+} 
+body{
+  border: 2px solid black;
+}
+.headerSection{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: bisque;
+}
+.center ul li{
+  display: inline;
+  list-style: none;
+  margin: 10px;
+}
+.left{
+   width: 150px;
+
+}
+.center{
+  flex: 4;
+
+}
+.search{
+  flex: 2;
+  width: 300px;
+}
+.right{
+  flex: 4;
+  display: flex;
+  justify-content: space-between;
+  padding:0px 10px;
+}
+.title{
+  font-size: 10px;
+  
+  
+  
+}
+.bannerSection{
+  width: 100%;
+}
+
+.menImages{
+  display: flex;
+
+}
+.menImages img{
+    height: 300px;
+    width: 250px;
+    margin: 5px;
+  
+}
+.ladiesImages{
+  display: flex;
+  margin: 5px;
+  gap: 10px;
+}
+.ladiesImages img{
+    height: 300px;
+    width: 250px;
+  
+}
+.ladiesbanner{
+   width: 100%;
+  
+}
+.bannerbox img{
+  width: 100%;
+  margin: 5px;
+  
+}
+.ladiesbanner img{
+  width: 100%;
+  
+}
+.FooterBox img{
+  width:100%;
+}
